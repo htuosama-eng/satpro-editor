@@ -1,3 +1,2 @@
--keep class com.satpro.editor.model.** { *; }
--keepclassmembers class com.satpro.editor.model.** { *; }
--dontwarn kotlinx.coroutines.**
+# No extra rules needed. The app is not minified by default.
+# The JavaScript bridge methods are annotated with @JavascriptInterface.
