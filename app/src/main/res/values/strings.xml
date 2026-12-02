@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">SatPro Editor</string>
-    <string name="upload_title">محرر قنوات الريسيفر</string>
-    <string name="upload_subtitle">الحل الذكي والاحترافي لإدارة ملفات القنوات بسهولة ودقة، بأدوات متقدمة وأداء موثوق لتجربة أسرع وأكثر كفاءة.</string>
-    <string name="pick_bin_prompt">اضغط لاختيار ملف BIN من جهازك</string>
-    <string name="pick_bin_hint">يدعم ملفات الرسيفرات المدعومة الخاصة بمحرر القنوات فقط</string>
-    <string name="load_sample_btn">تجربة بملف قنوات افتراضي</string>
-    <string name="export_bin_btn">تصدير ملف BIN</string>
+    <string name="offline_message">لا يوجد اتصال بالإنترنت أو تعذّر فتح المحرر. تحقق من الاتصال ثم أعد المحاولة.</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="choose_file">اختر ملف BIN</string>
+    <string name="no_file_app">لا يوجد تطبيق لاختيار الملفات على هذا الجهاز.</string>
+    <string name="open_external_failed">لا يوجد تطبيق يفتح هذا الرابط.</string>
+    <string name="download_started">بدأ تنزيل الملف: %1$s</string>
+    <string name="download_saved">تم حفظ الملف في مجلد التنزيلات: %1$s</string>
+    <string name="download_failed">تعذر حفظ الملف، حاول مرة أخرى.</string>
+    <string name="permission_needed">اسمح للتطبيق بالوصول إلى التخزين من الإعدادات ثم أعد المحاولة.</string>
+    <string name="permission_granted">تم منح الإذن. اضغط زر التصدير أو التنزيل مرة أخرى.</string>
 </resources>
