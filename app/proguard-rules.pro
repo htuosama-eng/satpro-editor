@@ -1,0 +1,3 @@
+-keep class com.satpro.editor.model.** { *; }
+-keepclassmembers class com.satpro.editor.model.** { *; }
+-dontwarn kotlinx.coroutines.**
